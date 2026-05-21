@@ -28,7 +28,7 @@ The `PAMAP2.ipynb` file is structured in a sequential and modular manner followi
   * *Exclusive to biomechanical sensors:* Standard deviation of the acceleration rate of change (`jerk_std_`) and spectral entropy (`spectral_entropy_`) are computed via the Real Fast Fourier Transform (RFFT).
   * *Composite Features:* Chest signal magnitude area (`sma_chest`), hand-to-ankle cross-Pearson correlation coefficient (`corr_hand_ankle`), and ankle dominant frequency (`freq_dominante_ankle`).
 
-### 4. Advanced Predictive Modeling and Fusion Methods (LOSO)
+### 4. Predictive Modeling and Fusion Methods (LOSO)
 The notebook implements and evaluates three classifier fusion approaches robust to class imbalance, validated via **Leave-One-Subject-Out (LOSO)** cross-validation to guarantee zero *Data Leakage* and measure true generalization capabilities on unseen users:
 1. **Method 1 — Random Forest Aggregation (*Bagging*):** A `RandomForestClassifier` trained on the full feature space with balanced subsample class weights to mitigate overfitting.
 2. **Method 2 — Voting with Heterogeneous Classifiers and Feature Subsets (`SubsetVotingClassifier`):** A custom ensemble class inspired by *mlxtend* is developed to perform **majority voting (*Hard Voting*)** by combining specialized models per signal topology:
